@@ -1,0 +1,46 @@
+{
+  "videos": [
+    {
+      "slug": "chu-dance-joyful-new-year",
+      "title": "Chu Dance, Joyful Chinese New Year",
+      "category": "Dynamic Posters",
+      "videoUrl": ""
+    },
+    {
+      "slug": "passion-for-winter",
+      "title": "Passion for Winter",
+      "category": "Dynamic Posters",
+      "videoUrl": ""
+    },
+    {
+      "slug": "wudang-sword-defines-the-world",
+      "title": "Wudang Sword, Defining the World",
+      "category": "Dynamic Posters",
+      "videoUrl": ""
+    },
+    {
+      "slug": "wudang-ink-seeking-the-way",
+      "title": "Wudang in Ink, Seeking the Way",
+      "category": "Dynamic Posters",
+      "videoUrl": ""
+    },
+    {
+      "slug": "jing-an-floral-charm-city-promotion",
+      "title": "Jing'an Floral Charm, Past and Present in Harmony",
+      "category": "City Promotion",
+      "videoUrl": ""
+    },
+    {
+      "slug": "ambrosial-whole-blueberry-short-ad",
+      "title": "Ambrosial Whole Blueberry Short Ad",
+      "category": "Commercial Ad",
+      "videoUrl": "https://www.youtube.com/embed/zn00cw2umoo"
+    },
+    {
+      "slug": "meituan-instant-delivery-animated-short",
+      "title": "Light After Despair",
+      "category": "Animated Short Clips",
+      "videoUrl": "https://www.youtube.com/embed/mA5hLS8ufJM"
+    }
+  ]
+}
